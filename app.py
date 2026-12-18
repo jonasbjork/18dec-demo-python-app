@@ -12,7 +12,7 @@ def hello():
       <body style="font-family: Arial; padding: 50px;">
       <h1>Demo Python App</h1>
       <p>Version: {VERSION}</p>
-      <p>GitOps CI/CD Demo with ArgoCD</p>
+      <p>Jonas Demo - GitOps CI/CD Demo with ArgoCD - 18 december 2026</p>
       </body>
     </html>
   '''
